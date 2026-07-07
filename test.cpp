@@ -245,4 +245,4 @@ cout << endl;
 
     perimeter=a+b+c;
     cout<<"perimeter="<<perimeter;
-}*/
+}*/ //abcd
