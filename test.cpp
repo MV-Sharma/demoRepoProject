@@ -43,7 +43,7 @@ for (int row = 0 ; row < n ; row = row + 1 )
    }
 }*/
 
-{
+/*{
     for (int row = 0 ; row < 6 ; row = row + 1 ) // outer loop 
     { 
         if ( row == 0 || row == 5 ) // dont add semicolon on if else statement  "means of this statement is both row has 5*in all colomn "
@@ -70,7 +70,7 @@ for (int row = 0 ; row < n ; row = row + 1 )
         }
     }
     }
-}
+}*/ 
 
 /*
     int rowcount,colcount;
@@ -245,4 +245,115 @@ cout << endl;
 
     perimeter=a+b+c;
     cout<<"perimeter="<<perimeter;
-}*/ //abcd
+}*/
+   //SOLID SQUARE PATTERN 
+/*{
+int n;
+cin >> n;
+for (int row=0;row<n;row=row+1) 
+{
+for(int col=0;col<n;col=col+1)
+{
+cout<<" * ";
+}
+cout<<endl;
+}
+return 0;
+}*/
+
+
+/*{
+    int n;
+    cin>>n;
+    for(int row=0;row<n;row=row+1)
+    {
+    for(int col=0;col<n;col=col+1)
+    {
+        if(row==0||row==n-1||col==0||col==n-1)
+        {
+            cout<<" * ";
+        }
+        else{
+            cout<<"   ";
+        }
+    }
+    cout<<endl;
+    }
+}*/
+
+/*{
+    int n;
+    cin>>n;
+    for(int row=0;row<n;row=row+1)
+    {
+        for(int col=0;col<n;col=col+1)
+        {
+            if(row==0||col==0||col==n-row-1)
+            {
+                cout<<" * ";
+            }
+            else{
+                cout<<"   ";
+            }
+        }
+        cout<<endl;
+    }
+}*/
+
+/*{
+    int n;
+    cin>>n;
+    for (int row=0;row<n;row=row+1)
+    {
+        int bom=0;
+        
+        for(int col=0;col<(2*n)-1;col=col+1)
+        {
+            if(col<n-row-1)
+            {
+                cout<<" ";
+            }
+            else if(bom<2*row+1)
+            {
+                cout<<"*";
+                bom=bom+1;
+            }
+            else
+            {
+                cout<<" ";
+            }
+        }
+        cout<<endl;
+    }
+}*/
+
+
+{
+    int n;
+    cin>>n;
+    for (int row=0;row<n;row=row+1)
+    {
+        int bom=0;
+        
+        for(int col=0;col<(2*n)-1;col=col+1)
+        {
+            if(col<n-row-1)
+            {
+                cout<<" ";
+            }
+            else if(bom<2*row+1)
+            {
+                if(bom==0||bom==2*row||row==n-1)
+                cout<<"*";
+                else
+                cout<<" ";
+                bom=bom+1;
+            }
+            else
+            {
+                cout<<" ";
+            }
+        }
+        cout<<endl;
+    }
+}
